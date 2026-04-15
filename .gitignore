@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+.env/
+Thumbs.db
+.DS_Store
+
+# outputs
+runs/
+demo_outputs/
+demo_outputs_v2/
+*.mp4
+*.avi
+*.mov
+
+# weights
+*.pt
+
+# local tools
+ffmpeg/
+ffmpeg.zip
